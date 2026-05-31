@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding:0;
+}
+html,body{
+    height:100%;
+    width:100%;
+}
+#main{
+    height:100%;
+width:100%;
+background-color: hotpink;
+
+}
+
+#header{
+    height:10vh;
+width:100%;
+background-color: rgb(199, 243, 156);
+
+}
+/* #page1{ */
+     /* height:90vh; */
+ /* width:100%; */
+ /* background-color: goldenrod; */
+}
